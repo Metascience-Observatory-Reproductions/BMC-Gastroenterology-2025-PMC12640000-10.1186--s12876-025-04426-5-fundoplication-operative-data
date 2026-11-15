@@ -1,0 +1,20 @@
+out_MOESM1_g/MOESM1_g.csv.bac9cdb1.json hits 0 seqs 68 sec 156.93 err None
+out_MOESM2_g/MOESM2_g.csv.323c7a77.json hits 0 seqs 69 sec 63.54 err None
+out_MOESM3/MOESM3.csv.1b18411c.json hits 6 seqs 215 sec 600.01 err timeout after 600s (hits are those found before it)
+   LES_g1 numpy_legacy:normal:even 48 0 111 587
+   LES_all numpy_legacy:normal:even 48 0 111 586
+   DeMeester_g1 numpy_legacy:normal:even 48 113 108 606
+   DeMeester_all numpy_legacy:normal:even 48 113 58 301
+   DeMeester_all numpy_legacy:normal:even 48 194 25 109
+   DeMeester_all numpy_legacy:normal:even 48 173 15 38
+out_MOESM3_g0/MOESM3_g0.csv.81fa748f.json hits 0 seqs 7 sec 161.53 err None
+out_MOESM3_g1rest/MOESM3_g1rest.csv.7b6301bc.json hits 0 seqs 5 sec 136.59 err None
+out_MOESM4_g/MOESM4_g.csv.15eec9ae.json hits 0 seqs 37 sec 0.19 err None
+out_MOESM5/MOESM5.csv.4eb82e1a.json hits 7 seqs 124 sec 207.8 err None
+   Blood loss (ml)_all numpy_legacy:normal:even 47 113 105 347
+   Blood loss (ml)_g1 numpy_legacy:normal:even 47 113 104 344
+   Time of operatio (min)_g1 numpy_legacy:normal:even 47 0 98 551
+   Time of operatio (min)_all numpy_legacy:normal:even 47 0 98 550
+   Postoperative exhaust time (h)_g1 numpy_legacy:normal:even 47 226 96 330
+   Postoperative exhaust time (h)_all numpy_legacy:normal:even 47 313 20 37
+   Postoperative exhaust time (h)_all numpy_legacy:normal:even 47 297 15 21
