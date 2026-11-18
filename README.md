@@ -11,6 +11,10 @@
 
 Haijun Du, Hongyi Dong, Ying Gao, Chuntao Liu, Xing Du, Diangang Liu. "Postoperative dysphagia and short-term outcomes following laparoscopic floppy Nissen fundoplication combined with V-flap suturing". *BMC Gastroenterology* 25 (2025). DOI: [10.1186/s12876-025-04426-5](https://doi.org/10.1186/s12876-025-04426-5). Europe PMC: [PMC12640000](https://europepmc.org/article/PMC/PMC12640000).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 The values are in the article's supplementary spreadsheets: `12876_2025_4426_MOESM3_ESM.xlsx` (baseline characteristics), `..._MOESM5_ESM.xlsx` (operative data), and MOESM1, MOESM2 and MOESM4 (GERD-Q scores, Saeed scores and symptoms). Each has one row per patient (173 rows), with `Name` replaced by `***` and `Group` 1 (LNF-V, 113 patients, sheet rows 2-114) or 0 (LNF, 60 patients, rows 115-174). `BMC-Gastroenterology-2025-PMC12640000-10.1186--s12876-025-04426-5-fundoplication-operative-data.csv` transcribes the five sheets cell for cell (`transcribe_xlsx.py`).
@@ -177,7 +181,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "The author(s) received no financial support for the research, authorship, and/or publication of this article."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
